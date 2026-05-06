@@ -184,10 +184,10 @@ Generated Preview
 
 # 👩‍💻 Authors
 
-### Sakshi  
+### Anuridhi  
 Web Developer • ML Student • AI Enthusiast
 
-### Anuridhi  
+### Sakshi  
 Web Developer • ML Student • AI Enthusiast
 
 ---
